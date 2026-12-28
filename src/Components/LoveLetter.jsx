@@ -26,7 +26,7 @@ function LoveLetter() {
               You deserve all the happiness in the world!
             </p>
 
-            <h3>Happy Birthday! 🎂❤️</h3>
+            <h3>Happy Birthday Dear! 🎂❤️</h3>
           </div>
         ) : (
           <h2>💌 Open Your Letter</h2>

@@ -18,9 +18,12 @@ function GiftBox() {
       </div>
 
       {opened && (
-        <h2 className="surprise">
-          You Are Special To Me, Monisha! ❤️And I always be with you 
-        </h2>
+        <h3 className="surprise">
+          You are not just special, you are someone who makes my world beautiful.
+May your smile never fade, and may happiness follow you everywhere.
+No matter where life takes us, a part of my heart will always wish the best for you.
+Keep shining, keep smiling, and always be happy. ❤️✨ 
+        </h3>
       )}
 
       <p>Click the gift box to open your surprise!</p>

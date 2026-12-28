@@ -20,6 +20,12 @@ body {
   text-align: center;
   overflow: hidden;
 }
+/* MUSIC */
+
+.music {
+  margin: 20px;
+  max-width: 90%;
+}
 
 /* HERO SECTION */
 
